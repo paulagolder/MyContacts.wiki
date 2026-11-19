@@ -66,6 +66,8 @@ A contact can be linked to others, and the links are shown under the details, ea
 
 To add a link, choose the kind of link and the other contact in the lists near the bottom, then click **Add as link**. For *related*, MyContacts asks what the relationship is.
 
+To make everyone with a tag members of this contact, for a family or a club say, choose the tag in the list at the bottom and click **Add group as members**. MyContacts asks first, and says how many it added. People who are already members are left out.
+
 When someone else's entry links to this contact but this one doesn't link back, the link is listed with a **Reflect** button. Click it to add the matching link here.
 
 ## Bringing a vCard into one contact
