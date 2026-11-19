@@ -60,7 +60,7 @@ Click the **Edit** button at the top right of the contact, beside its name:
 
 ## Links between contacts
 
-A contact can be linked to others, and the links are shown under the details, each with a **View** button to go to that person.
+A contact can be linked to others, and the links are shown under the details, each with a **View** button to go to that person and a **Remove** button to take the link off. A *Related to* link also has **Edit**, to change the relationship.
 
 - **Related to**: family and friends, such as *husband*, *daughter* or *friend*.
 - **Member of** and **Has members**: for a group or household, such as a family whose members each have their own entry.
