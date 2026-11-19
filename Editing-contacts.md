@@ -14,6 +14,7 @@ The strip under the mode buttons chooses which contact you're on:
 - **Previous** and **Next** step through the list.
 - The drop-down in the middle jumps straight to a name.
 - The list on the left (*all*, or a tag such as *family*) narrows the contacts you step through.
+- **Tag (n)** next to the drop-down puts the contact you're on onto the *tagged* list, and n says how many are on it. On a tagged contact the button reads **Untag (n)** and takes them off. Choose *tagged* in the list on the left to step through just those contacts.
 
 ## Adding a new contact
 
@@ -39,7 +40,7 @@ An address has a box for each line. To save typing, click **IMPORT** while editi
 
 ### Tags
 
-Tags put contacts into groups, such as *family* or *christmas cards*, so you can browse, export or print labels for just that group. While editing **tags**, type a new tag and click **ADD TAG**. To remove tags, tick them and click **DELETE SELECTED**.
+Tags put contacts into groups, such as *family* or *christmas cards*, so you can browse, export or print labels for just that group. The *tagged* tag is the one the **Tag** button uses, for picking contacts out one by one as you browse. While editing **tags**, type a new tag and click **ADD TAG**. To remove tags, tick them and click **DELETE SELECTED**.
 
 ### Photos
 
@@ -64,9 +65,9 @@ A contact can be linked to others, and the links are shown under the details, ea
 - **Related to**: family and friends, such as *husband*, *daughter* or *friend*.
 - **Member of** and **Has members**: for a group or household, such as a family whose members each have their own entry.
 
-To add a link, choose the kind of link and the other contact in the lists near the bottom, then click **Add as link**. For *related*, MyContacts asks what the relationship is.
+To add a link, use the row under *Make this contact a member of a group or family, or note a relationship*: choose the kind of link, then the group, family or person, and click **Add as link**. For *related*, MyContacts asks what the relationship is.
 
-To make everyone with a tag members of this contact, for a family or a club say, choose the tag in the list at the bottom and click **Add group as members**. MyContacts asks first, and says how many it added. People who are already members are left out.
+To make a whole list of people members of a group or family at once, use **Search**. Find them first: by a search, or by typing a tag (such as *tagged*) and clicking **Search Tags**. Then, at the right of the line with **Tag selection**, choose the group or family in **Make these members of**. MyContacts asks first, and says how many it added. People who are already members are left out.
 
 When someone else's entry links to this contact but this one doesn't link back, the link is listed with a **Reflect** button. Click it to add the matching link here.
 
