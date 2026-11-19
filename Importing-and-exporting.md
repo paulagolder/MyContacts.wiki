@@ -25,8 +25,6 @@ Some things to know:
 
 In the full window, open the contact and click **Export vCard**. Choose where to save the `.vcf` file, then attach it to an email. Most phones and address books can open it.
 
-## Exporting your contacts
-
 ## Choosing which contacts
 
 Backup, Export Contacts and Print Labels each start with the same choice:
