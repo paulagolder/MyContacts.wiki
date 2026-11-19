@@ -4,7 +4,7 @@ MyContacts keeps your address book on your own computer: contacts, groups and ta
 
 It has two windows:
 
-- **Contacts-lite**, the small window that opens first, for looking someone up while you do something else. Type in the search box, pick a name, and their address, phones, WhatsApp, email and birthday appear. It stays on top of other windows unless you unpin it.
+- **MyContacts-lite**, the small window that opens first, for looking someone up while you do something else. Type in the search box, pick a name, and their address, phones, WhatsApp, email and birthday appear. It stays on top of other windows unless you unpin it.
 - **MyContacts**, the full window, for adding and editing contacts, printing labels, importing, exporting and making backups. Open it with the window button on the Contacts window's top line. You can also add anew contact by selecting the + symbol.
 
 ## Help pages
