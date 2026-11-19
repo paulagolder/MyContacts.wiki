@@ -18,8 +18,8 @@ The strip under the mode buttons chooses which contact you're on:
 ## Adding a new contact
 
 1. Click **+ New contact** at the top left of the full window, from any mode (or **+** on the Contacts window).
-2. Click **Edit** beside **name** and fill in the forename and surname. When you click **UPDATE**, the contact's name in the list is made from it, as *Surname  Forename*.
-3. Add the other details, as below.
+2. Type the forename and surname, and click **OK**. Nothing is saved until you do, so **Cancel** leaves no trace. The contact appears in the list as *Surname  Forename*.
+3. The new contact opens in Edit, with empty address, mobile and email rows: click **Edit** beside each to fill them in, and add any other details as below.
 
 ## Changing a detail
 
@@ -54,7 +54,7 @@ The quickest way to add a WhatsApp number is from the small Contacts window. Cli
 Click the **Edit** button at the top right of the contact, beside its name:
 
 - To rename it in the list, change the name in the box and click **UPDATE**.
-- **DELETE** removes the whole contact, after asking you to make sure.
+- **DELETE** removes the whole contact, after asking you to make sure, then moves on to the next contact.
 - **CANCEL** leaves it as it was. While this is open, the rest of the contact can't be changed.
 
 ## Links between contacts
