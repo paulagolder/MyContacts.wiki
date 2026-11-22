@@ -59,6 +59,7 @@ The quickest way to add a WhatsApp number is from the small Contacts window. Cli
 - change a kind's **label**, the name shown on the Browse and Edit pages (double-click it),
 - change its **order**, which sets where it comes in a contact's list of details (lower numbers first),
 - untick **Edit** or **Browse** to hide it from that page. Nothing is deleted: the details stay in your address book and in backups, and ticking the box shows them again.
+- tick **Lite** to show it in the small Contacts window too, or untick it to leave it out. The window shows the ticked kinds in their order. Kinds other than the usual address, phones, WhatsApp, email and birthday have their label in small grey text underneath, so you can tell what they are. Only the plain detail shows (not one marked *old* or *work*, say). Name and photo are always shown at the top.
 
 Changes are saved straight away.
 
