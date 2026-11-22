@@ -64,6 +64,8 @@ Changes are saved straight away.
 
 To add a new kind, such as *Skype*, type its label at the bottom, choose the kind of data it holds (text, phone, email, date, and so on) and which kind it should come after, and click **Add**. It then appears in the Edit page's list.
 
+To find the contacts that have a particular kind of detail, select it and click **Tag contacts with it**. They all get a tag such as *has fax*: choose it in the list at the top left to step through them on Browse, or type it on **Search** and click **Search Tags**. Clicking again brings the tag up to date, so contacts whose detail you've removed drop off the list. Delete the tag in **Tools › Other › Manage Tags & Lists** when you're done; the details themselves are untouched.
+
 **Delete selected type** removes a kind of detail, but only when none of your contacts has one, so no details can be lost. To retire a kind that's in use, delete those details from the contacts first (the count in the table shows how many are left), or just untick Edit and Browse to hide it.
 
 The main kinds, such as name, address, phone, email and tags, can't be deleted, because MyContacts relies on them.
