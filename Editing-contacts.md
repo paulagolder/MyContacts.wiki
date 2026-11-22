@@ -30,9 +30,11 @@ Most details also have a small box for a **qualifier**, which tells two of the s
 
 ## Adding a detail
 
-Choose the kind of detail in the list on the left, under the details (for example *phone*), then click **Create new attribute**. It appears empty in the list: click its **Edit** to fill it in.
+Choose the kind of detail in the list on the left, under the details (for example *Phone*), then click **Create new attribute**. It appears empty in the list: click its **Edit** to fill it in.
 
-The kinds of detail are: address, birthday, anniversary, email, phone, mobile, WhatsApp, fax, webpage, photo, department, position, tags and note.
+The list starts on the detail this contact is most likely to need next: the kind most of your contacts have that this one doesn't yet, such as Address, then Email or Phone. Every kind is still in the list, so you can add a second phone or email too.
+
+The kinds of detail are: address, birthday, anniversary, email, phone, mobile, WhatsApp, fax, webpage, photo, department, position, tags and note. You can add your own kinds, as below.
 
 ### Addresses
 
@@ -40,7 +42,7 @@ An address has a box for each line. To save typing, click **IMPORT** while editi
 
 ### Tags
 
-Tags put contacts into groups, such as *family* or *christmas cards*, so you can browse, export or print labels for just that group. The *tagged* tag is the one the **Tag** button uses, for picking contacts out one by one as you browse. While editing **tags**, type a new tag and click **ADD TAG**. To remove tags, tick them and click **DELETE SELECTED**.
+Tags put contacts into groups, such as *family* or *christmas cards*, so you can browse, export or print labels for just that group. The *tagged* tag is the one the **Tag** button uses, for picking contacts out one by one as you browse. While editing **tags**, type a new tag and press **Enter** or click **ADD TAG**. To remove tags, tick them and click **DELETE SELECTED**.
 
 ### Photos
 
@@ -49,6 +51,22 @@ While editing **photo**, click **REPLACE** and choose a picture. It's shrunk to 
 ### WhatsApp
 
 The quickest way to add a WhatsApp number is from the small Contacts window. Click the contact's phone or mobile, and in the box that opens, click **Add WhatsApp**. The number shown is saved as their WhatsApp number, and a WhatsApp button appears on the contact.
+
+## Kinds of detail
+
+**Tools › Other › Attribute Types** lists every kind of detail, with how many of your contacts have one. In the table you can:
+
+- change a kind's **label**, the name shown on the Browse and Edit pages (double-click it),
+- change its **order**, which sets where it comes in a contact's list of details (lower numbers first),
+- untick **Edit** or **Browse** to hide it from that page. Nothing is deleted: the details stay in your address book and in backups, and ticking the box shows them again.
+
+Changes are saved straight away.
+
+To add a new kind, such as *Skype*, type its label at the bottom, choose the kind of data it holds (text, phone, email, date, and so on) and which kind it should come after, and click **Add**. It then appears in the Edit page's list.
+
+**Delete selected type** removes a kind of detail, but only when none of your contacts has one, so no details can be lost. To retire a kind that's in use, delete those details from the contacts first (the count in the table shows how many are left), or just untick Edit and Browse to hide it.
+
+The main kinds, such as name, address, phone, email and tags, can't be deleted, because MyContacts relies on them.
 
 ## Renaming or deleting a contact
 
