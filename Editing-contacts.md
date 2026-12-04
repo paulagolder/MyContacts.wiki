@@ -40,6 +40,8 @@ The kinds of detail are: address, birthday, anniversary, email, phone, mobile, W
 
 An address has a box for each line. To save typing, click **IMPORT** while editing an address, and paste in a whole address, for example from an email. MyContacts splits it into the lines for you. Check them before clicking **UPDATE**.
 
+A birthday or anniversary has boxes for the day, month and year. Type the month as a number (*3*) or a name (*March* or *Mar*): either way it's saved the same, and shown in words, such as *7 January 1946*. Leave the year empty if you don't know it, and the date shows as *25 September*.
+
 ### Tags
 
 Tags put contacts into groups, such as *family* or *christmas cards*, so you can browse, export or print labels for just that group. The *tagged* tag is the one the **Tag** button uses, for picking contacts out one by one as you browse. While editing **tags**, type a new tag and press **Enter** or click **ADD TAG**. To remove tags, tick them and click **DELETE SELECTED**.
@@ -59,7 +61,7 @@ The quickest way to add a WhatsApp number is from the small Contacts window. Cli
 - change a kind's **label**, the name shown on the Browse and Edit pages (double-click it),
 - change its **order**, which sets where it comes in a contact's list of details (lower numbers first),
 - untick **Edit** or **Browse** to hide it from that page. Nothing is deleted: the details stay in your address book and in backups, and ticking the box shows them again.
-- tick **Lite** to show it in the small Contacts window too, or untick it to leave it out. The window shows the ticked kinds in their order. Kinds other than the usual address, phones, WhatsApp, email and birthday have their label in small grey text underneath, so you can tell what they are. Only the plain detail shows (not one marked *old* or *work*, say). Name and photo are always shown at the top.
+- tick **Lite** to show it in the small Contacts window too, or untick it to leave it out. The window shows the ticked kinds in their order. Kinds other than the usual address, phones, WhatsApp, email and birthday have their label in small grey text underneath, so you can tell what they are. Only the plain detail shows (not one marked *old* or *work*, say). Dates are the exception: an anniversary marked *Wedding* shows too, labelled *Wedding*, so tick **Lite** for Anniversary to see couples' wedding anniversaries. Name and photo are always shown at the top.
 
 Changes are saved straight away.
 
