@@ -43,6 +43,25 @@ It starts at whatever you're browsing in the main window. To put together a grou
 
 **Tools › Export › Print Labels** prints address labels for the contacts you choose, on the label sheet you choose.
 
+For your sheet, choose **Avery L7160** or **Blick RS232117** (both 21 labels, 3 across and 7 down). Before printing a batch, print one page on plain paper and hold it against a label sheet up to the light. Each page has its template's name in small print at the top, so you can tell which one you used.
+
+A contact with no address of its own gets the address of the group it belongs to, following groups of groups (a partner who is a member of someone who lives with their parents gets the parents' address).
+
+### Adding a label sheet
+
+The sheets are listed in `labelTemplates.xml`, in the `.mccontacts` folder in your home folder. To add one, copy the Avery entry, give it a new name, and change the numbers to those on the packet or the maker's website. They are in millimetres, the same ones Word (*Label Options › Details*) and LibreOffice (*Labels › Format*) ask for:
+
+| Setting | Meaning |
+|---|---|
+| `ncols`, `nrows` | labels across and down |
+| `topmargin`, `leftmargin` | paper edge to the first label |
+| `labelwidth`, `labelheight` | the label itself |
+| `hpitch`, `vpitch` | start of one label to the start of the next, including any gap |
+| `toppadding`, `leftpadding` | where the address starts inside the label |
+| `font` | `smallNormal` or `largeBold` |
+
+If the packet gives only the label size, the margins usually split what's left of the A4 page equally (for 7 rows of 38.1 mm: (297 − 7 × 38.1) ÷ 2 = 15.15 mm at the top and bottom).
+
 ## Backups
 
 Make a backup now and then, and keep it somewhere other than your computer, such as a USB stick or email.
